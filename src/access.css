@@ -418,6 +418,9 @@ th button {
   display: grid;
   gap: 10px;
 }
+.import-file + .import-file {
+  margin-top: 16px;
+}
 .import-file input {
   width: 100%;
   height: auto;
